@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CaJu Bolos | Confeitaria Artesanal & Bolos Caseiros</title>
+    <meta name="description" content="Bolos caseiros artesanais feitos com carinho por Carla e Junior. Sabores inesquecíveis para o seu café da tarde.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo" aria-label="CaJu Bolos - Página Inicial">
+                CaJu<span class="logo-accent">Bolos</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="primaryNav" aria-label="Menu principal">
+                <span class="hamburger"></span>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                    <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                    <li>
+                        <a href="https://wa.me/5511977565435" target="_blank" class="btn btn-sm btn-primary">Fazer Encomenda</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">Sabor de Infância & Afeto</span>
+                    <h1>O Resgate do Verdadeiro Bolo Caseiro</h1>
+                    <p>Feitos diariamente a quatro mãos por Carla e Junior, combinando tradição de família e os melhores ingredientes.</p>
+                    <div class="hero-actions">
+                        <a href="https://wa.me/5511977565435" target="_blank" class="btn btn-primary">Pedir no WhatsApp</a>
+                        <a href="#cardapio" class="btn btn-outline">Ver Cardápio</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="img.logotipo.png" alt="CaJu Bolos" class="hero-img-foto" onerror="this.src='//via.placeholder.com/500x380?text=CaJu+Bolos';">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Nós -->
+        <section id="sobre" class="sobre section-padding scroll-reveal">
+            <div class="container sobre-grid">
+                <div class="sobre-media">
+                    <img src="img.familiaccajubolos.jpeg" alt="Carla e Junior" class="sobre-img-foto" onerror="this.src='https://via.placeholder.com/500x380?text=Carla+e+Junior';">
+                </div>
+                <div class="sobre-content">
+                    <span class="section-tag">Nossa Trajetória</span>
+                    <h2>Uma História Cultivada com Amor e Confeitaria</h2>
+                    <p>A paixão pelos doces não surgiu por acaso. Anos atrás, a <strong>Carla</strong> deu seus primeiros passos na confeitaria vendendo bolos de pote, trufas e doçuras artesanais ao lado de sua mãe. De porta em porta, ela descobriu o poder de transformar momentos com o afeto de uma boa receita.</p>
+                    <p>Mas antes, a vida uniu a Carla ao <strong>Junior</strong>. O parceiro de vida logo se tornou parceiro de bancada e de sonhos. Da fusão desses nomes e propósitos, nasceu a <strong>CaJu Bolos</strong>.</p>
+                    <p>Hoje, focamos no essencial: bolos caseiros macios, cheirosos e preparados com o cuidado de quem cozinha para a própria família.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cardápio Interativo -->
+        <section id="cardapio" class="cardapio section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Cardápio Artesanal</span>
+                    <h2>Nossas Especialidades</h2>
+                    <p class="rendimento-tag">✨ Todos os nossos bolos rendem até 16 fatias fartas!</p>
+                </div>
+
+                <!-- Controles de Filtro -->
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="tradicional">Tradicionais</button>
+                    <button class="filter-btn" data-filter="especial">Especiais</button>
+                </div>
+
+                <!-- Grid de Produtos Sem Imagens -->
+                <div class="cardapio-grid" id="cardapioGrid">
+                    
+                    <!-- 1. Fubá com Goiabada -->
+                    <article class="card-product" data-category="especial">
+                        <div class="card-body">
+                            <span class="card-tag tag-special">Especial</span>
+                            <h3>Fubá com Goiabada</h3>
+                            <p>Massa macia de fubá com pedaços generosos de goiabada derretida.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 39,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Fubá%20com%20Goiabada" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Milho -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Milho</h3>
+                            <p>Sabor autêntico do milho selecionado, perfeito para o café.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 39,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Milho" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Chocolate 50% Cacau -->
+                    <article class="card-product" data-category="especial">
+                        <div class="card-body">
+                            <span class="card-tag tag-special">Especial</span>
+                            <h3>Chocolate 50% Cacau</h3>
+                            <p>Massa intensa, bem fofinha e com sabor marcante de cacau nobre.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 49,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Chocolate%2050%" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Iogurte Natural -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Iogurte Natural</h3>
+                            <p>Leve, extremamente macio e com um toque delicado para qualquer hora.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 34,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Iogurte%20Natural" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. Fubá com Erva Doce -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Fubá com Erva Doce</h3>
+                            <p>Aquele cheirinho e sabor inesquecível que lembra casa de vó.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 34,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Fubá%20com%20Erva%20Doce" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. Cenoura -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Cenoura com Cobertura de Chocolate</h3>
+                            <p>Massa leve e cor vibrante, o verdadeiro clássico da tarde.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 39,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Cenoura" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 7. Fubá Cremoso -->
+                    <article class="card-product" data-category="especial">
+                        <div class="card-body">
+                            <span class="card-tag tag-special">Especial</span>
+                            <h3>Fubá Cremoso</h3>
+                            <p>Textura única que derrete na boca, cremosidade na medida certa.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 49,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Fubá%20Cremoso" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 8. Laranja -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Laranja</h3>
+                            <p>Feito com o suco fresco da fruta, refrescante e aromático.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 39,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Laranja" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 9. Limão -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Limão</h3>
+                            <p>Equilíbrio perfeito entre o doce da massa e o azedinho do limão.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 39,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Limão" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 10. Fubá Tradicional -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Fubá</h3>
+                            <p>Simples, fofinho e ideal para acompanhar um café quentinho.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 34,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Fubá" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 11. Banana -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Banana</h3>
+                            <p>Massa muito macia com o doce natural e marcante da banana.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 39,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Banana" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 12. Maçã -->
+                    <article class="card-product" data-category="tradicional">
+                        <div class="card-body">
+                            <span class="card-tag">Tradicional</span>
+                            <h3>Maçã</h3>
+                            <p>Sabor delicado e textura incrivelmente fofinha.</p>
+                            <div class="card-footer">
+                                <span class="price">R$ 39,99</span>
+                                <a href="https://wa.me/5511977565435?text=Olá!%20Quero%20encomendar%20um%20Bolo%20de%20Maçã" target="_blank" class="btn-link">Pedir →</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais -->
+        <section id="diferenciais" class="diferenciais section-padding scroll-reveal">
+            <div class="container">
+                <div class="diferenciais-grid">
+                    <div class="diff-card">
+                        <div class="diff-icon">✨</div>
+                        <h3>Assado no Dia</h3>
+                        <p>Nossos bolos saem do forno diariamente para garantir máxima maciez e aroma.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-icon">❤️</div>
+                        <h3>Afeto Familiar</h3>
+                        <p>A união de Carla e Junior em cada detalhe do preparo e atendimento.</p>
+                    </div>
+                    <div class="diff-card">
+                        <div class="diff-icon">🌾</div>
+                        <h3>Sem Misturas Prontas</h3>
+                        <p>Ingredientes naturais e selecionados, sem conservantes ou aditivos industriais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="logo">CaJu<span class="logo-accent">Bolos</span>
+                <p>Doce tradição artesanal levada à sua mesa com carinho.</p>
+                <p class="footer-social">
+                    <strong>Instagram:</strong> 
+                    <a href="https://instagram.com/cajubolos" target="_blank">@cajubolos</a>
+                </p>
+            </div>
+            <div class="footer-info">
+                <h4>Atendimento & Localização</h4>
+                <p>📍 Rua Nilton Machado de Barros, 678</p>
+                <p>🕒 Horários disponíveis sob consulta (dependendo do dia)</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Encomendas</h4>
+                <p>📱 (11) 97756-5435</p>
+                <a href="https://wa.me/5511977565435" target="_blank" class="btn-footer">Falar no WhatsApp</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2026 CaJu Bolos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
